@@ -1,2 +1,7 @@
 # ESP32-Digital-Camera
 This repository documents the process of building a digital camera using an ESP32 XIAO SENSE.
+
+The pinout description for the ILI9341 can be found on LCD WIKI:
+[LCD wiki](https://www.waveshare.com/wiki/2.4inch_LCD_Module)
+An example of how to connect to module to a raspberry pi on Waveshare wiki:
+[Waveshare wiki](https://www.waveshare.com/wiki/2.4inch_LCD_Module)
