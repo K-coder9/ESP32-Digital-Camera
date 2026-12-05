@@ -6,3 +6,6 @@ The pinout description for the ILI9341 can be found on LCD WIKI:
 <br>
 An example of how to connect to module to a raspberry pi on Waveshare wiki:
 [Waveshare wiki](https://www.waveshare.com/wiki/2.4inch_LCD_Module)
+
+The basic schematic of the ESP32 and the peripherals can be seen below:
+[!image](schematic diagram.png)
