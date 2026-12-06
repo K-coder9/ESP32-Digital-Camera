@@ -9,7 +9,7 @@ An example of how to connect to module to a raspberry pi on Waveshare wiki:
 
 The basic schematic of the ESP32 and the peripherals can be seen below:
 <br>
-![image](images/schematic_diagram.png)
+![image](images/schematic_with_button.png)
 <br>
 The code will follow this structure given in the block diagram.
 The code for the interfacing between the esp32 and the LCD display is modified from an Instructables tutorial: [Instructables](https://www.instructables.com/ESP32-ESP32-CAM-With-OV2640-Using-SIPHSPI-for-TFT-/)
