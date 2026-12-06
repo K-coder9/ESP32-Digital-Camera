@@ -10,3 +10,5 @@ An example of how to connect to module to a raspberry pi on Waveshare wiki:
 The basic schematic of the ESP32 and the peripherals can be seen below:
 <br>
 ![image](images/schematic_diagram.png)
+<br>
+The code will follow this structure given in the block diagram.
