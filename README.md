@@ -1,4 +1,4 @@
-# ESP32-Digital-Camera (Work in Porgress)
+# ESP32-Digital-Camera (Work in Progress)
 This repository documents the process of building a digital camera using an ESP32 XIAO SENSE.
 
 The pinout description for the ILI9341 can be found on LCD WIKI:
