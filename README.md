@@ -15,3 +15,6 @@ The code will follow this structure given in the block diagram.
 The code for the interfacing between the esp32 and the LCD display is modified from an Instructables tutorial: [Instructables](https://www.instructables.com/ESP32-ESP32-CAM-With-OV2640-Using-SIPHSPI-for-TFT-/)
 <br>
 # Battery charger
+<br> 
+The battery can be charged through the ESP32's USBC, the details and recommendations for power management and ESP32 set up can be found in documentation provided by SEED studio: 
+[Seed studio](https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/)
