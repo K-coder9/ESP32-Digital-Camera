@@ -9,7 +9,8 @@ An example of how to connect to module to a raspberry pi on Waveshare wiki:
 <br>
 The Platform IO setup tutorial: 
 [Platform IO setup][https://docs.piolabs.com/hardware/boards/espressif32/seeed-xiao-esp32s3]
-
+<br>
+[Seeed studio platformio tutorial][https://wiki.seeedstudio.com/epaper_work_with_platformio/]
 The basic schematic of the ESP32 and the peripherals can be seen below:
 <br>
 ![image](images/schematic_with_button.png)
