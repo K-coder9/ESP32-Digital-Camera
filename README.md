@@ -20,4 +20,4 @@ The code for the interfacing between the esp32 and the LCD display is modified f
 <br>
 # Battery charger
 <br> 
-The battery can be charged through the ESP32's USBC, the details and recommendations for power management and ESP32 set up can be found in documentation provided by SEED studio.
+The battery can be charged through the ESP32's USBC, the details and recommendations for power management and ESP32 set up can be found in documentation provided by SEEED studio.
