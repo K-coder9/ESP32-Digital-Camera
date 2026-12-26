@@ -1,6 +1,7 @@
 #include <Arduino.h>
 #include <Adafruit_GFX.h>
 #include <Adafruit_ILI9341.h>
+#include "esp_camera.h"
 #include <SPI.h>
 
 #define SWITCH_PIN 1;
@@ -18,10 +19,11 @@ void setup() {
 void loop() {
   // put your main code here, to run repeatedly:
   //get the camera to display on the TFT screen 
+    
 }
 
 // put function definitions here:
-void snap_photo(){
+void snap_photo(void){
   if(digitalRead(SWITCH_PIN)==HIGH){
     buttonPressed = 1;
   }
