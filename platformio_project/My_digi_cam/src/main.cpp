@@ -1,18 +1,31 @@
 #include <Arduino.h>
+#include <Adafruit_GFX.h>
+#include <Adafruit_ILI9341.h>
+#include <SPI.h>
 
-// put function declarations here:
-int myFunction(int, int);
+#define SWITCH_PIN 1;
+//camera switch flag
+int buttonPressed = 0;
+//interrupt to manage the switch pin
+
 
 void setup() {
-  // put your setup code here, to run once:
-  int result = myFunction(2, 3);
+  //initialize SPI communication between esp32 and TFT display
+  SPI.begin(7,9,8,4); //SCK, MISO, MOSI, CS
+
 }
 
 void loop() {
   // put your main code here, to run repeatedly:
+  //get the camera to display on the TFT screen 
 }
 
 // put function definitions here:
-int myFunction(int x, int y) {
-  return x + y;
+void snap_photo(){
+  if(digitalRead(SWITCH_PIN)==HIGH){
+    buttonPressed = 1;
+  }
+  else {
+    buttonPressed = 0;
+  }
 }
