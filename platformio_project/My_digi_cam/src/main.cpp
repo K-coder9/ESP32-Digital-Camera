@@ -4,7 +4,7 @@
 #include "esp_camera.h"
 #include <SPI.h>
 
-#define SWITCH_PIN 1;
+#define SWITCH_PIN 1
 //camera switch flag
 int buttonPressed = 0;
 //interrupt to manage the switch pin
@@ -19,6 +19,7 @@ void setup() {
 void loop() {
   // put your main code here, to run repeatedly:
   //get the camera to display on the TFT screen 
+  // use camera_init
     
 }
 
