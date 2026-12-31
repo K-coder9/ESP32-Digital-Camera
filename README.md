@@ -21,6 +21,12 @@ The code for the interfacing between the esp32 and the LCD display is modified f
 Initialisation and camera set up advice can be found on: 
 [ESP_CAMERA_github][https://github.com/espressif/esp32-camera]
 <br>
+Within the repo above navigate to esp32-camera/examples/camera_example/main
+/camera_pinout.h where a variety of camera pin configurations can be found for a variety of ESP32 development boards. This project uses the XIAO SENSE ESP32S3 from SEEED studio. Make sure to copy the relevant pin configuration and paste it into camerea_pins.h. 
+<br>
 # Battery charger
 <br> 
 The battery can be charged through the ESP32's USBC, the details and recommendations for power management and ESP32 set up can be found in documentation provided by SEEED studio.
+<br>
+#Similar works for reference 
+[Instructables build youw own mini cam][https://www.instructables.com/Build-Your-Own-Mini-Digital-Camera-With-ESP32-S3-C/]
