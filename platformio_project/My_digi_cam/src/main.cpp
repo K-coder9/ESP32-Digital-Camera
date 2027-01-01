@@ -9,10 +9,14 @@
 //camera switch flag
 int buttonPressed = 0;
 //interrupt to manage the switch pin
-
+esp_err_t err ;
+int psramFound_val = 0;
 
 void setup() {
   //initialize SPI communication between esp32 and TFT display
+  //initialise serial monitor 
+  Serial.begin(115200);
+  delay(3000);// to print out the camera initalisation error messag
   SPI.begin(7,9,8,4); //SCK, MISO, MOSI, CS
 
   camera_config_t config;
@@ -44,14 +48,49 @@ void setup() {
   config.jpeg_quality = 12;
   config.fb_count = 1;
   config.jpeg_buffer_size = 0;
+  //initialise the camera
+  // camera init
+  err = esp_camera_init(&config);
+  if (err != ESP_OK) {
+    Serial.printf("Camera init failed with error 0x%x", err);
+    return;
+  }
+  delay(1000);
 
 }
 
 void loop() {
   // put your main code here, to run repeatedly:
   //get the camera to display on the TFT screen 
-  // use camera_init
-  esp_camera_fb_get();
+  //CHECK CAMERA Initialisation: 
+  Serial.printf("Camera init failed with error 0x%x", err);
+  psramFound_val = psramFound();
+  if(psramFound_val){
+    Serial.println("PSRAM is found");
+  }
+  else{
+    Serial.println("PSRAM is not found");
+  }
+  delay(1000);
+  //CHECK CAMERA DATA 
+  camera_fb_t *cam_frame = esp_camera_fb_get(); 
+  if(cam_frame == NULL){
+    Serial.println("Camera capture failed");
+    delay(1000);
+    return;
+  }
+  else{
+    Serial.println("The length of the image buffer is:"+String(cam_frame->len));
+    if(cam_frame->buf[0]==0xFF && cam_frame->buf[1]==0xD8){
+      Serial.println("The image is a JPEG image");
+      delay(1000);
+    }
+    else{
+      Serial.println("The image is not a JPEG image");
+      delay(1000);
+    }
+  }
+  
   delay(1000);
 
     
